@@ -46,7 +46,8 @@
   <img src="assets/dashboard.png" alt="Главная панель FunPay Target" width="88%" />
 </p>
 <p align="center">
-  <img src="assets/plugins.png" alt="Каталог встроенных плагинов FunPay Target" width="88%" />
+  <img src="assets/plugins.png" alt="Каталог встроенных плагинов FunPay Target" width="60%" />
+  <img src="assets/miniapp.png" alt="Мобильная панель Telegram Mini App" width="27%" />
 </p>
 
 ---
