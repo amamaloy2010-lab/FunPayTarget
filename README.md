@@ -1,12 +1,12 @@
-﻿<h1 align="center">⚡ FunPay Target</h1>
+<h1 align="center">⚡ FunPay Target</h1>
 <h4 align="center">Современное Desktop-приложение + круглосуточный VPS / Docker Worker и Telegram-бот для полной автоматизации FunPay</h4>
 
 <p align="center">
   <a href="https://github.com/amamaloy2010-lab/FunPayTarget/releases/latest">
     <img src="https://img.shields.io/badge/Скачать-FunPay%20Target%20Setup.exe-22C55E?style=for-the-badge&logo=windows" alt="Download">
   </a>
-  <a href="https://t.me/target_core">
-    <img src="https://img.shields.io/badge/Чат%20пользователей-@target__core-26A5E4?style=for-the-badge&logo=telegram" alt="Telegram Group">
+  <a href="https://t.me/target_fov">
+    <img src="https://img.shields.io/badge/Чат%20пользователей-@target__fov-26A5E4?style=for-the-badge&logo=telegram" alt="Telegram Group">
   </a>
   <a href="https://t.me/target_funpaybot">
     <img src="https://img.shields.io/badge/Бот%20и%20Mini%20App-@target__funpaybot-0EA5E9?style=for-the-badge&logo=telegram" alt="Bot">
@@ -17,7 +17,7 @@
 </p>
 
 <h2 align="center">
-  💬 Основная группа общения и новостей: <a href="https://t.me/target_core">@target_core</a> • Разработчик: <a href="https://t.me/i1ovemy1ove">@i1ovemy1ove</a>
+  💬 Основная группа общения и новостей: <a href="https://t.me/target_fov">@target_fov</a> • Разработчик: <a href="https://t.me/i1ovemy1ove">@i1ovemy1ove</a>
 </h2>
 
 > [!IMPORTANT]
@@ -96,7 +96,7 @@
 - **Никаких консолей и сложной настройки Python** — всё в одном современном Windows-приложении на русском языке.
 - **Прозрачная документация прямо внутри программы** — у каждого плагина есть подробная вкладка `📖 Инструкция` с примерами.
 - **Закрытая архитектура обновлений** — конфиденциальные данные пользователей, ключи и `.maFile` хранятся только локально или на их собственном VPS.
-- **Регулярные апдейты** — новые модули и фиксы выходят каждую неделю по запросам из чата [**@target_core**](https://t.me/target_core).
+- **Регулярные апдейты** — новые модули и фиксы выходят каждую неделю по запросам из чата [**@target_fov**](https://t.me/target_fov).
 
 ---
 
@@ -145,7 +145,7 @@
 
 ## ❓ **Нужна помощь?**
 
-- 💬 **Основная группа для общения, обновлений и вопросов:** [**@target_core**](https://t.me/target_core)
+- 💬 **Основная группа для общения, обновлений и вопросов:** [**@target_fov**](https://t.me/target_fov)
 - 👨‍💻 **Разработчик:** [**@i1ovemy1ove**](https://t.me/i1ovemy1ove)
 - 🤖 **Бот авторизации и Mini App:** [**@target_funpaybot**](https://t.me/target_funpaybot)
 - 🛠️ **Поддержка (тикеты):** [**@help_targetbot**](https://t.me/help_targetbot)
